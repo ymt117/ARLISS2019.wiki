@@ -21,3 +21,15 @@ Then connection.
 <div align="center">
 <img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_TeraTerm.png" alt="img" width="50%">
 </div>
+
+# Writing
+
+Install writing software from [here](https://mono-wireless.com/jp/products/TWE-APPS/LiteProg/index.html).
+
+Turn on the TWE-Lite while holding down the PRG button.
+
+Download the binary file of the program to write from [here](https://mono-wireless.com/jp/products/TWE-APPS/App_Twelite/download.html).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_writing_software.png" alt="img" width="50%">
+</div>
