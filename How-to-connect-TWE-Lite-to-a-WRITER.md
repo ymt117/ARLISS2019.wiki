@@ -4,6 +4,10 @@
 <img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_Writer.png" alt="img" width="50%">
 </div>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_Wiring.JPG" alt="img" width="50%">
+</div>
+
 # Connection
 
 Connect TWE-Lite and PC via WRITER.
