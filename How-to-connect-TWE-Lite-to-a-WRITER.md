@@ -19,6 +19,8 @@ Press the "+" key 3 times.
 Then connection. 
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_TeraTerm_config.png" alt="img" width="50%">
+<img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_TeraTerm_config2.png" alt="img" width="50%">
 <img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/TWE-Lite_TeraTerm.png" alt="img" width="50%">
 </div>
 
