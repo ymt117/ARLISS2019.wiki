@@ -2,7 +2,7 @@
 
 　書き込み時の配線を表に示します．NUCLEOボードから基板を切り離さずにST-Linkとして使用する場合は，1枚目の画像に示したようにジャンパピンを外して使用します．
 
- UART用のTXピンとRXピンは書き込み時は接続しなくても良いです．
+　UART用のTXピンとRXピンは書き込み時は接続しなくても良いです．
 
 　The wiring at the time of writing is shown in the table. When using as a ST-Link without disconnecting the substrate from the NUCLEO board, remove the jumper pins as shown in the first image.
 
