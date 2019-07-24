@@ -6,12 +6,12 @@
 
 |CanSat|ST-Link|
 |:---|:---|
-|1 3.3V|3.3V|
-|4 SWCLK|2 SWCLK|
-|2 GND|3 GND|
-|3 SWDIO|4 SWDIO|
-|1 RX|1 TX|
-|2 TX|2 RX|
+|3.3V|3.3V|
+|SWCLK|SWCLK|
+|GND|GND|
+|SWDIO|SWDIO|
+|RX|TX|
+|TX|RX|
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/ymt117/ARLISS2019/master/image/Upload3.png" alt="img" width="50%">
